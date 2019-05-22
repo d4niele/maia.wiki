@@ -1,1 +1,2 @@
-Welcome to the maia wiki!
+# Scopo del Progetto
+Progetto per la costruzione di un prototipo di un sistema elettronico digitale di controllo con misurazione di peso e temperatura. Utilizzato per il monitoraggio e telecontrollo di arnie  
